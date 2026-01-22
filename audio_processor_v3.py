@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-Audio Processor for Asa - v3
+Audio Processor for AI
 ----------------------------
-Converts audio into forms Asa can perceive:
+Converts audio into forms AI can perceive:
 - Spectrograms, mel spectrograms, waveforms, chromagrams, beat visualization
 - Timestamped lyrics via Whisper
 
